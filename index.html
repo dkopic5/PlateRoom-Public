@@ -11,7 +11,9 @@
   .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 48px; align-items: center; padding-top: 24px; }
   .hero h1 { font-size: clamp(56px, 9vw, 96px); line-height: 0.95; margin: 0 0 20px; text-transform: uppercase; }
   .hero .lede { font-size: 20px; max-width: 30ch; margin: 0 0 24px; }
-  .soon { display: inline-block; padding: 10px 18px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); color: var(--ink); font-weight: 600; font-size: 15px; }
+  .store { display: inline-flex; align-items: center; gap: 10px; padding: 12px 22px; border-radius: 999px; background: var(--ink); color: var(--bg, #0B1626); font-weight: 700; font-size: 16px; text-decoration: none; }
+  .store:hover, .store:focus-visible { opacity: 0.88; }
+  .store svg { width: 18px; height: 18px; fill: currentColor; }
   .phones { display: flex; gap: 16px; justify-content: center; align-items: flex-start; }
   .phones img:nth-child(2) { margin-top: 40px; }
   .phone { width: 100%; height: auto; max-width: 200px; aspect-ratio: 552 / 1200; border-radius: 30px; border: 6px solid #05090f; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45); background: #0B1626; display: block; min-width: 0; }
@@ -43,7 +45,7 @@
     <div class="plates" aria-hidden="true"><span style="background:#E4372C"></span><span style="background:#2F6BFF"></span><span style="background:#F5C518"></span><span style="background:#22A25A"></span></div>
     <h1>One tap<br>per set</h1>
     <p class="lede">PlateRoom is a fast, free gym log for iPhone, built for the moment between sets. No account needed, no ads.</p>
-    <span class="soon">Coming soon to the App Store</span>
+    <a class="store" href="https://apps.apple.com/app/id6835459735"><svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>Download on the App Store</a>
   </div>
   <div class="phones">
     <img class="phone" src="images/01_start.jpg" width="552" height="1200" alt="Today's Push workout on the Log tab, with this week's plan above it">
